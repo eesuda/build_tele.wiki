@@ -1,7 +1,7 @@
 Quick Start
 ===========
 
-1.  Power on the board, wait for .
+1.  Power on the board, wait for 50 seconds.
 
 2.  Join the Wi-Fi named "test" with your notebook or phone.
 
@@ -57,7 +57,7 @@ This method returns a response body struture:
 |---------------|:-------|:-----------------------|:-------------------|
 | temperature   | number | temperature in Celsius | `null` if no value |
 | humidity      | number | humidity               | `null` if no value |
-| acceleration  | number | In unit of             |                    |
+| acceleration  | number | In unit of "g"         |                    |
 
 GPS
 ---
@@ -139,7 +139,7 @@ Set camera/image properties.
 <td align="left">The size index. Acceptable values are:<br />
 0: set to full size &quot;2560x1920&quot;<br />
 1: set to &quot;1264x948&quot;<br />
-2: set to &quot;624x468&quot;</td>
+2: set to &quot;624x468&quot; (default)</td>
 </tr>
 </tbody>
 </table>
