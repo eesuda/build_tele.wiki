@@ -67,4 +67,4 @@
 
     mount -t yaffs2 /dev/mtdblock7 /mnt/nand
     cd /mnt/nand
-    tar xjf /home/debian/rootfs-tele.tar.bz2
+    tar xzpf /home/debian/rootfs-tele.tgz
